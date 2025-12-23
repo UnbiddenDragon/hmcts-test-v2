@@ -1,0 +1,30 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+# Temporary files
+*.tmp
+*.log
+
+# env file
+.env
+
+
+# IntelliJ IDEA files
+.idea/
+/out
+*.iws
+*.iml
+*.ipr
+
+# VS Code files
+.vscode/*
+
+
+#allure-results
+allure-report
+allure-results

@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./dist",
+  "rootDir": "./"
+  },
+  "include": [
+    "pages/**/*.ts",
+    "utils/**/*.ts",
+    "playwright.config.ts"
+, "fixtures/axe-fixture.ts"  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}

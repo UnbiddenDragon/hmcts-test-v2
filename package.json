@@ -1,0 +1,30 @@
+{
+  "name": "playwright-project",
+  "version": "1.0.0",
+  "description": "A simple Playwright project for testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "build": "tsc",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.4.3",
+    "dotenv": "^17.2.3",
+    "eslint": "^7.0.0",
+    "typescript": "^4.0.0"
+  },
+  "dependencies": {},
+  "scripts": {
+  "test:allure": "yarn playwright test && yarn allure generate allure-results --clean -o allure-report && yarn allure open allure-report",
+  "test:allure:force": "yarn playwright test || true; yarn allure generate allure-results --clean -o allure-report; yarn allure open allure-report",
+  "test:install": "yarn add -D @playwright/test allure-playwright"
+  }
+}
